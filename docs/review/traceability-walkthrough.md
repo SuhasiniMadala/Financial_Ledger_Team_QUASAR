@@ -32,6 +32,6 @@ Owner: Geethika M. Presented live; time about 4 minutes. Every link below is a r
 
 ## Check before presenting
 
-- [X] `mvn test -Dtest=ConcurrencyApiTest#sameKeyConcurrentlyExecutesOnce -Djacoco.skip=true` passes on the final `main`.
-- [X] Line numbers in row 5 still match after the final merge (`IdempotencyService.java`).
-- [X] Issue #9 / #14 and PR #24 / #25 links open on GitHub.
+- [x] `mvn test -Dtest=ConcurrencyApiTest#sameKeyConcurrentlyExecutesOnce -Djacoco.skip=true` passes on the final `main`. Rehearsal 2026-11-28 18:16 IST on `stage4/member-3-release` (= `main` `8c878c6` + documentation commits only): Tests run: 1, Failures: 0, Errors: 0, BUILD SUCCESS.
+- [x] Line numbers in row 5 still match after the final merge (`IdempotencyService.java`): `execute` is lines 55-78; `repository.find` line 59, reused key -> `IDEMPOTENCY_KEY_REUSED` lines 62-64, replay line 66, `operation.get()` line 68, `repository.insert` lines 74-75 (checked 2026-11-28).
+- [x] Issue #9 / #14 and PR #24 / #25 links open on GitHub: issues #9 and #14 CLOSED; PR #24 MERGED (merge `3c5c491`), PR #25 MERGED (merge `594e58f`); commits `f5a8770`, `be87709`, `1c9cdd8` exist (checked 2026-11-28 with `gh`).
