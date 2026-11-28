@@ -48,4 +48,4 @@ Accuracy check: notes opened and confirmed: ... ; result: PASS / FAIL
 (paste here)
 ```
 
-Accuracy check: ... ; result: PASS / FAIL
+Accuracy check: notes opened and confirmed: [[api-idempotency-and-retry-semantics]], [[sqlite-write-lock-and-driver-behaviour]] - both say what the answer claims; result: PASS

@@ -32,6 +32,6 @@ Owner: Geethika M. Presented live; time about 4 minutes. Every link below is a r
 
 ## Check before presenting
 
-- [ ] `mvn test -Dtest=ConcurrencyApiTest#sameKeyConcurrentlyExecutesOnce -Djacoco.skip=true` passes on the final `main`.
-- [ ] Line numbers in row 5 still match after the final merge (`IdempotencyService.java`).
-- [ ] Issue #9 / #14 and PR #24 / #25 links open on GitHub.
+- [X] `mvn test -Dtest=ConcurrencyApiTest#sameKeyConcurrentlyExecutesOnce -Djacoco.skip=true` passes on the final `main`.
+- [X] Line numbers in row 5 still match after the final merge (`IdempotencyService.java`).
+- [X] Issue #9 / #14 and PR #24 / #25 links open on GitHub.
