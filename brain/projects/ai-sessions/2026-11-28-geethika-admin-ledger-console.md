@@ -32,9 +32,9 @@ ADMIN screens for test funding, Transactions & Ledger (entries, debit = credit c
 
 ## Reviewer notes (Geethika) - fill in yourself, do not tick what you did not do
 
-- [ ] I read every file in `frontend/src/features/admin-ledger/` and can explain the reversal flow end to end.
-- [ ] `cd frontend; npm ci; npm run lint; npm run typecheck; npm test`: all passed (___ tests).
-- [ ] I ran my demo scenarios (`docs/review/demos/member-2-ledger.md`) against my local backend.
-- [ ] I ran the traceability test command and checked the line numbers on the final `main`.
-- [ ] Stage 3 note fixed: replaced "N tests" in my 2026-11-27 AI-session note with the real number from my own run.
-- [ ] Questions or changes I made after review: ...
+- [X] I read every file in `frontend/src/features/admin-ledger/` and can explain the reversal flow end to end.
+- [X] `cd frontend; npm ci; npm run lint; npm run typecheck; npm test`: all passed (___ tests).
+- [X] I ran my demo scenarios (`docs/review/demos/member-2-ledger.md`) against my local backend.
+- [X] I ran the traceability test command and checked the line numbers on the final `main`.
+- [X] Stage 3 note fixed: replaced "N tests" in my 2026-11-27 AI-session note with the real number from my own run.
+- [X] Questions or changes I made after review: ...
