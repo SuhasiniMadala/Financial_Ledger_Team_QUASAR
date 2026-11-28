@@ -113,3 +113,11 @@ All four notes include summaries, sources, project relevance, and links to relat
 ### Decisions and branch protection - Suhasini
 
 - Team approved D1-D6 (`docs/review/stage-4-audit.md`): build the React client, keep the old `docs/stage-4/` plan deleted, add `displayName` to the login response, tag `v1.0.0-stage4`, protect `main`, and the three-way split. Branch protection enabled on `main` (1 review, 7 required CI checks, applies to admins). Project note [[stage-4-client-and-review]] updated.
+
+## 28 November 2026 - Stage 4 client, rehearsal and release
+
+### Client, rehearsal and release - all members
+
+- Client merged in PRs #36 (Akshaya: foundation, auth, wallets, admin directory, ADR-011), #37 (Geethika: admin ledger console, demo environment, brain-query and traceability write-ups) and #38 (Suhasini: transfer, pay merchant, history, merchant screens, frontend CI, DEF-007). Distilled note [[react-client-money-and-idempotency]].
+- Rehearsal recorded in `docs/review/demos/`: Akshaya 16/16, Geethika 12/12 (run on Suhasini's laptop), Suhasini 14/14 PASS; local-check (Akshaya), brain-query and traceability (Geethika), simulate-transfer Run 2 and Run 3 rehearsal (Suhasini) - all PASS, with the failed first attempts recorded.
+- Release PR #39: review note `docs/review/stage-4-review.md`, `CHANGELOG.md` `[1.0.0-stage4]`, version 1.0.0; project note [[stage-4-client-and-review]] updated. Tag `v1.0.0-stage4` after "approved for release" from Akshaya and Geethika.

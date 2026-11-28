@@ -38,7 +38,7 @@ public class OpenApiConfig {
     @Bean
     public OpenAPI ledgerOpenApi() {
         return new OpenAPI()
-                .info(new Info().title("Financial Ledger API (Team QUASAR)").version("0.3.0")
+                .info(new Info().title("Financial Ledger API (Team QUASAR)").version("1.0.0")
                         .description("Double-entry digital wallet and ledger. Money is always an integer number of minor units "
                                 + "(amountMinor, paise for INR). Errors use the ErrorResponse schema; codes are listed per operation."));
     }

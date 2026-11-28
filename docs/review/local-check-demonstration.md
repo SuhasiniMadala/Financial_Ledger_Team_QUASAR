@@ -22,10 +22,11 @@ Paste the report table from `target/local-check-report.md` after each run. Only 
 
 | Date | Who | Commit (`git rev-parse --short HEAD`) | Step 1 Build | Step 2 Tests | Step 3 Start | Step 4 Health | Overall | Server stopped |
 |---|---|---|---|---|---|---|---|---|
-| | Akshaya (rehearsal) | | | | | | NOT YET RUN | |
+| 2026-11-28 | Akshaya (rehearsal) | 8c878c6 | PASS | FAIL (5 errors) | NOT RUN | NOT RUN | FAIL | yes |
+| 2026-11-28 | Akshaya (rehearsal) | 51609ae | PASS | PASS (154 tests; 0 failures, 0 errors) | PASS | PASS (HTTP 200; status UP; database UP) | PASS | yes |
 | | Akshaya (live review) | | | | | | NOT YET RUN | |
 
-CI also runs the same script on a clean Linux machine on every PR (job "local-check skill on a clean machine"); link the run of the final `main` here: (fill in).
+CI also runs the same script on a clean Linux machine on every PR (job "local-check skill on a clean machine"); link the run of the final `main` here: before the release merge, `main` @ `0fe45cc` - job green in https://github.com/SuhasiniMadala/Financial_Ledger_Team_QUASAR/actions/runs/46154952282 (the run on the release merge commit is linked from the GitHub Release).
 
 ## If it fails live
 

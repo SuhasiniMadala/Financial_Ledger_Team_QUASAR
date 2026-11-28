@@ -32,4 +32,10 @@ Active project note (PARA "projects"). Audit, decisions and work split: `docs/re
 - ADR-011 (Akshaya): React + Vite, `/api` proxy instead of CORS, `sessionStorage` session, money as integer paise in the client (distilled note `brain/resources/react-client-money-and-idempotency.md`, added with ADR-011).
 - Money stays integer paise end to end ([[monetary-representation-and-integer-units]]); the client never computes balances.
 
+## Status (2026-11-28)
+
+- P0 #35, A1 #36, G1 #37 and S1 #38 merged; Geethika's reviewer notes #41 merged. Release PR #39 (R1) carries the rehearsal evidence of all three members (16/16, 12/12, 14/14 PASS), the skill runs and the release files.
+- Review note (SB-2): `docs/review/stage-4-review.md` - what worked, what did not (DEF-007, the failed first local-check run, upload mistakes, Maven 429) and what we would change.
+- Release `v1.0.0-stage4` (`CHANGELOG.md`): tagged only after #39 is merged, CI is green on `main` and Akshaya and Geethika have commented "approved for release" (D4).
+
 Previous stage: [[stage-3-testing-and-ci]], [[stage-3-review]].

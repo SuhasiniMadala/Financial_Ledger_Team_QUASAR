@@ -31,8 +31,8 @@ The modules build on each other, so PRs are merged in this order: **M1 -> M2 -> 
 
 ## Releases
 
-- Tags follow `v<major>.<minor>.<patch>-stage<N>`; Stage 3 is `v0.3.0-stage3`.
-- Tag only after every Stage 3 PR is merged and CI on `main` is green. Record the release in `CHANGELOG.md`.
+- Tags follow `v<major>.<minor>.<patch>-stage<N>`; Stage 3 is `v0.3.0-stage3`, Stage 4 (final) is `v1.0.0-stage4` (decision D4).
+- Tag only after every PR of the stage is merged and CI on `main` is green. Record the release in `CHANGELOG.md`. For Stage 4, Akshaya and Geethika also comment "approved for release" on the release PR first.
 
 ## Branch protection (repository owner, once)
 
