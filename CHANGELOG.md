@@ -4,7 +4,32 @@ All notable changes to this project. Format based on "Keep a Changelog"; version
 
 ## [Unreleased]
 
-Stage 4 (React client and final demonstration) - nothing yet.
+Nothing yet.
+
+## [1.0.0-stage4] - 2026-11-28 (Stage 4: React client and final review)
+
+Merged in PRs #35 (P0 Suhasini), #36 (A1 Akshaya), #37 (G1 Geethika), #38 (S1 Suhasini), #41 (Geethika's reviewer notes) and the release PR #39; tagged `v1.0.0-stage4` with CI green on `main` after Akshaya and Geethika commented "approved for release" (decision D4). Review note: `docs/review/stage-4-review.md`.
+
+### Added
+- React client `frontend/` (React + Vite, ADR-011) for all three roles (SRS 3.1, UI-01..UI-05):
+  - USER: dashboard and wallets, transfer, pay merchant, history and transaction detail (A1 Akshaya, S1 Suhasini);
+  - MERCHANT: account, payments received, statistics (S1 Suhasini);
+  - ADMIN: users & merchants, wallets with freeze/unfreeze/deactivate (A1 Akshaya); test funding, transactions & ledger entries, reversal, reconciliation, statistics (G1 Geethika).
+- Money stays integer paise in the client (string parsing, Indian formatting identical to the backend, guard tests); one idempotent submit hook `useFinancialSubmit` for every money form (same key on retry, button disabled in flight); the client never computes a balance.
+- `displayName` in the login response (decision D3).
+- CI jobs "Frontend (lint, types, tests, build)" and "Frontend integration (real backend)"; the integration test drives the real backend through the client's API modules and ends with reconciliation PASS.
+- Stage 4 review material in `docs/review/`: audit, demo environment and script, one demo guide per member (rehearsal 16/16, 12/12 and 14/14 PASS), local-check, brain-query and traceability write-ups, this release's review note.
+- `simulate-transfer -Evaluate` Stage 4 runs (TQ-7) in `docs/testing/stage-4-skill-evaluation.md`: Run 1, Run 2 on final `main` and the Run 3 rehearsal all Overall PASS.
+- Brain: [[react-client-money-and-idempotency]], Stage 4 project note and AI-session notes for every member.
+
+### Changed
+- Version 1.0.0 (`pom.xml`, OpenAPI info); `docs/api/openapi.json` regenerated.
+- Branch protection on `main` (1 approving review, required CI checks, applies to admins; decision D5); the two frontend jobs are required checks as well.
+- README, user guide and traceability matrix cover the client (UI rows).
+- The simulate-transfer skill no longer hard-codes the jar version.
+
+### Fixed
+- DEF-007: the frontend CI job ran on Node 20, which Vitest 5 and jsdom 31 do not support; CI now uses Node 24 and `engines` requires `^22.22.2 || >=24.15.0`.
 
 ## v0.3.0-stage3 - 2026-11-27 (Stage 3: Testing and CI)
 

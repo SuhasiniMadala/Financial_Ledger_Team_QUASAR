@@ -3,7 +3,7 @@
   "info" : {
     "title" : "Financial Ledger API (Team QUASAR)",
     "description" : "Double-entry digital wallet and ledger. Money is always an integer number of minor units (amountMinor, paise for INR). Errors use the ErrorResponse schema; codes are listed per operation.",
-    "version" : "0.3.0"
+    "version" : "1.0.0"
   },
   "servers" : [ {
     "url" : "http://localhost:62852",

@@ -13,7 +13,7 @@
 
     <groupId>com.quasar</groupId>
     <artifactId>financial-ledger</artifactId>
-    <version>0.3.0-SNAPSHOT</version>
+    <version>1.0.0</version>
     <name>financial-ledger</name>
     <description>Financial Ledger &amp; Digital Wallet API - Team QUASAR</description>
 
