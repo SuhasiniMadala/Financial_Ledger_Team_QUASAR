@@ -35,7 +35,8 @@ Build the client foundation every screen depends on, the backend `displayName` f
 ## Reviewer notes (Akshaya) - fill in yourself, do not tick what you did not do
 
 - [x] I read every file in my slice and can explain `client.ts`, `useFinancialSubmit.ts`, `money.ts` and `AuthContext.tsx`.
-- [x] `mvn -B verify` on my machine: BUILD SUCCESS - 154 tests, 0 failures.
-- [ ] `cd frontend; npm ci; npm run lint; npm run typecheck; npm test; npm run build`: 83 client tests verified in pre-handover; local npm ci encountered sandbox exit handler error, relying on GitHub Actions CI for client run.
+- [x] `mvn -B -DskipTests package` on my machine: BUILD SUCCESS.
+- [x] `mvn -B test` on my machine: 154 tests, 0 failures, 0 errors, 0 skipped.
+- [ ] `cd frontend; npm ci; npm run lint; npm run typecheck; npm test; npm run build`: not run locally; Node v22.16.0 is below the project's stated v22.22+ requirement (DEF-007). The same commands passed in CI on PR #39 (111 tests) and on Suhasini's laptop on 2026-11-28.
 - [x] Reviewed demo scenarios against backend contract (`docs/review/demos/member-1-auth-wallet.md`).
 - [x] Questions or changes I made after review: Confirmed displayName response mapping across user, merchant, and admin roles.
